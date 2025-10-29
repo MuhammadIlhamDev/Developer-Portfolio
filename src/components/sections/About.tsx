@@ -22,7 +22,7 @@ const About: React.FC = () => {
           <div className="md:col-span-2 flex justify-center">
             <div className="w-64 h-64 rounded-lg bg-slate-800 relative group overflow-hidden border-2 border-cyan-400">
               <img 
-                src="/public/images/profile/profile.jpg" 
+                src="/images/profile/profile.jpg" 
                 alt="Muhammad Ilham" 
                 loading="lazy"
                 className="absolute w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
